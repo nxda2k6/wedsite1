@@ -87,14 +87,14 @@ body {
 /* Login Button */
 .btn-login {
     width: 100%;
-    background-color: #ef9080; /* Màu cam nhạt giống ảnh */
+    background-color: #e72c0c; /* Màu cam nhạt giống ảnh */
     color: white;
     border: none;
     padding: 12px;
     font-size: 14px;
     font-weight: 500;
     border-radius: 2px;
-    cursor: not-allowed; /* Giống Shopee khi chưa nhập liệu */
+    /*cursor: not-allowed;  Giống Shopee khi chưa nhập liệu */
     margin-top: 10px;
 }
 
